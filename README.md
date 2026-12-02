@@ -5,7 +5,7 @@
 - My code is modularized in a .ipynb file, designed to be run cell by cell sequentially from the top of the screen to the bottom
 - I recommend using Google Colab or a comparable program
 
-### Dependencies - Setup
+### Dependencies - Files
 - The included dependencies.py file contains the dependencies needed for this code
 - To import the .jsonl.gz category files go to https://amazon-reviews-2023.github.io/ and scroll down to the 'Grouped by Category' section, this section lists the categories
 - I selected the Software and Grocery_And_Gourmet_Food categories, but any of the categories can be selected, the category names in code will need to be adjusted accordingly
