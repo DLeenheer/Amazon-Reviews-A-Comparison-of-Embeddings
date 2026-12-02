@@ -1,5 +1,5 @@
-# Amazon_Reviews_Embeddings
-Final project for CSPB 3832
+# Amazon Reviews: A Comparison of Embeddings
+## Final project for CSPB 3832
 
 
 How to run your code
