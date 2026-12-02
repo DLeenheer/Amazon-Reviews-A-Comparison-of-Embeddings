@@ -7,6 +7,7 @@
 
 ### Dependencies - Setup
 - the following need to be installed, they are included as the first cell of my coding file
+- I have also included a stand-a-lone dependencies file with these to this project
 
 !pip install datasets transformers torch bertopic
 
