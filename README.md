@@ -6,8 +6,7 @@
 - I recommend using Google Colab or a comparable program
 
 ### Dependencies - Setup
-- the following need to be installed, they are included as the first cell of my coding file
-- I have also included a stand-a-lone dependencies file with these to this project
+- the included dependencies.py file contains the dependencies needed for this code
 
 !pip install datasets transformers torch bertopic
 
