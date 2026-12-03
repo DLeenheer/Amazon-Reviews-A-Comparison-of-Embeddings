@@ -4,6 +4,7 @@
 ### How to Run my code
 - My code is modularized in a .ipynb file, designed to be run cell by cell sequentially from the top of the screen to the bottom
 - I recommend using Google Colab or a comparable program
+- The category files I used for this project are too large for the GitHub file upload, these files uploaded successfully to Google Colab
 
 ### Dependencies - Files
 - The included dependencies.py file contains the dependencies needed for this code
