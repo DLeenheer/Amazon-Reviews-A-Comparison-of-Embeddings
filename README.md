@@ -2,8 +2,10 @@
 ## Final project for CSPB 3832
 
 ### How to Run my code
-- My code is modularized in a .ipynb file, designed to be run cell by cell sequentially from the top of the screen to the bottom
-- I recommend using Google Colab or a comparable program
+- My code is modularized in a .ipynb file format, designed to be run cell by cell sequentially from the top of the screen to the bottom
+  - The colab-code.ipynb file shows the original format and layout
+  - The cody.py is the same code but in python file, I included this version to be able to read the code easier
+- I recommend using Google Colab or a comparable program to run my code
 - The category files I used for this project are too large for the GitHub file upload, these files uploaded successfully to Google Colab
 
 ### Dependencies - Files
